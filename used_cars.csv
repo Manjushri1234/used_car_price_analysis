@@ -1,0 +1,4 @@
+price, year, mileage, fuel, transmission, owner_type
+500000,2018,40000,Petrol,Manual,First
+300000,2015,70000,Diesel,Manual,Second
+800000,2020,20000,Petrol,Automatic,First
